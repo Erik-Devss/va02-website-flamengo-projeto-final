@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect width="640" height="360" fill="#121214"/>
+  <rect x="0" y="0" width="640" height="8" fill="#b81414"/>
+  <rect x="28" y="28" width="584" height="304" fill="none" stroke="#c69c3a" stroke-opacity="0.45" stroke-width="1.5"/>
+  <text x="52" y="78" fill="#c69c3a" font-family="Inter, Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="3">EXPOSICAO</text>
+  <text x="52" y="168" fill="#f6f4ef" font-family="Georgia, serif" font-size="34" font-weight="700">ACERVO E MEMORIA</text>
+  <text x="52" y="212" fill="#f6f4ef" font-family="Georgia, serif" font-size="34" font-weight="700">DA GAVEA AO MUNDO</text>
+  <line x1="52" y1="248" x2="220" y2="248" stroke="#b81414" stroke-width="3"/>
+  <text x="52" y="286" fill="#b3b0a8" font-family="Inter, Arial, sans-serif" font-size="14" letter-spacing="1.5">MEMORIA &amp; COBERTURA RUBRO-NEGRA</text>
+</svg>

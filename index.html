@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Memorial &amp; Portal CRF | Clube de Regatas do Flamengo</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#inicio">
+        <img src="assets/img/escudo-flamengo.png" alt="Escudo do Clube de Regatas do Flamengo">
+        <div>
+          <span class="brand-title">Memorial &amp; Portal CRF</span>
+          <span class="brand-subtitle">Historia, Acervo &amp; Cobertura Rubro-Negra</span>
+        </div>
+      </a>
+      <nav class="main-nav" aria-label="Navegacao principal">
+        <ul>
+          <li><a href="#noticias">Noticias</a></li>
+          <li><a href="#rumores">Rumores</a></li>
+          <li><a href="#jogos">Jogos</a></li>
+          <li><a href="#classificacao">Tabela</a></li>
+          <li><a href="#transmissoes">Transmissoes</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero / Apresentacao -->
+    <section id="inicio" class="hero">
+      <div class="container">
+        <span class="hero-eyebrow">Desde 1895 • Rio de Janeiro</span>
+        <h2>Historia Rubro-Negra, Memoria Viva e Cobertura Esportiva</h2>
+        <p>Fundado em 1895 como clube de remo na Praia do Flamengo, no Rio de Janeiro, o Clube de Regatas do Flamengo expandiu suas fronteiras ao incorporar o futebol e construir uma trajetoria marcada por titulos nacionais, continentais e mundiais. Da Gavea ao Maracana, sua historia reune geracoes de idolos, momentos decisivos e uma identificacao popular que transformou o manto rubro-negro em um patrimonio vivo do esporte brasileiro.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#noticias">Explorar Noticias</a>
+          <a class="btn btn-outline-light" href="#jogos">Ver Jogos e Tabela</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Secao de Noticias (container #noticias-grid preparado para futura integracao JS) -->
+    <section id="noticias" class="content-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Acervo &amp; Redacao</span>
+            <h2>Noticias e Memoria</h2>
+          </div>
+          <span class="section-tag">Atualizacoes do Clube</span>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Categorias de noticias">
+          <button type="button" class="filter-btn active" data-categoria="Todas">Todas</button>
+          <button type="button" class="filter-btn" data-categoria="Futebol">Futebol</button>
+          <button type="button" class="filter-btn" data-categoria="Memoria">Memoria</button>
+          <button type="button" class="filter-btn" data-categoria="Base">Base</button>
+        </div>
+
+        <div id="noticias-grid">
+          <article class="news-card" data-categoria="Futebol">
+            <img src="assets/img/acervo-2.svg" alt="Bastidores do elenco no Ninho do Urubu">
+            <div class="news-card-body">
+              <span class="news-meta">Futebol • 02 Dez 2026</span>
+              <h3>Preparacao no Ninho do Urubu foca ajustes taticos para a reta final</h3>
+              <p>Comissao tecnica comanda sessoes de posse de bola e transicao ofensiva com foco na consistencia defensiva da equipe.</p>
+              <a class="card-action" href="#jogos">Ver agenda relacionada →</a>
+            </div>
+          </article>
+
+          <article class="news-card" data-categoria="Memoria">
+            <img src="assets/img/acervo-1.svg" alt="Galeria de titulos e pecas historicas">
+            <div class="news-card-body">
+              <span class="news-meta">Memoria • 01 Dez 2026</span>
+              <h3>Galeria de titulos e pecas historicas ganha destaque no circuito de memoria</h3>
+              <p>Camisas, flamulas, recortes e registros fotograficos reconectam torcedores de diferentes geracoes as grandes conquistas.</p>
+              <a class="card-action" href="#jogos">Ver agenda relacionada →</a>
+            </div>
+          </article>
+
+          <article class="news-card" data-categoria="Base">
+            <img src="assets/img/acervo-3.svg" alt="Categorias de base do Flamengo">
+            <div class="news-card-body">
+              <span class="news-meta">Base • 30 Nov 2026</span>
+              <h3>Categorias de base avancam na formacao de atletas para o elenco principal</h3>
+              <p>Jovens formados no clube seguem integrados a rotinas de avaliacao fisica e tatica sob acompanhamento permanente.</p>
+              <a class="card-action" href="#jogos">Ver agenda relacionada →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Secao de Rumores (container #rumores-lista preparado para futura integracao JS) -->
+    <section id="rumores" class="content-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Bastidores e Scout</span>
+            <h2>Rumores e Movimentacoes</h2>
+          </div>
+          <span class="section-tag">Mercado da Bola</span>
+        </div>
+
+        <div id="rumores-lista">
+          <article class="rumor-card">
+            <div class="rumor-top">
+              <span>Sondagem</span>
+              <span>02 Dez 2026</span>
+            </div>
+            <h3>Lateral-esquerdo em observacao</h3>
+            <p>Departamento de scout monitora nomes para ampliar opcoes pelo lado esquerdo na proxima janela. (Origem: Mercado Nacional)</p>
+          </article>
+
+          <article class="rumor-card">
+            <div class="rumor-top">
+              <span>Analise Tecnica</span>
+              <span>29 Nov 2026</span>
+            </div>
+            <h3>Volante box-to-box monitorado</h3>
+            <p>Relatorios de desempenho fisico e recuperacao de posse foram avaliados internamente sem proposta formal aberta. (Origem: Futebol Sul-Americano)</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Secao de Jogos (container #jogos-lista preparado para futura integracao JS) -->
+    <section id="jogos" class="content-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Calendario e Resultados</span>
+            <h2>Jogos</h2>
+          </div>
+          <span class="section-tag">Temporada 2026</span>
+        </div>
+
+        <div class="filter-bar" role="group" aria-label="Filtrar jogos">
+          <button type="button" class="filter-btn active" data-tipo-jogo="todos">Todos</button>
+          <button type="button" class="filter-btn" data-tipo-jogo="passado">Resultados</button>
+          <button type="button" class="filter-btn" data-tipo-jogo="proximo">Proximos</button>
+        </div>
+
+        <div id="jogos-lista">
+          <article class="match-card" data-tipo="passado">
+            <div class="match-head">
+              <span>Campeonato Brasileiro - 36a Rodada</span>
+              <span>29 Nov 2026</span>
+            </div>
+            <div class="match-teams">
+              <span>Flamengo</span>
+              <span class="match-placar">2 x 1</span>
+              <span>Cruzeiro</span>
+            </div>
+            <div class="match-foot">
+              <span>Maracana, Rio de Janeiro</span>
+              <a class="card-action" href="html/jogo-detalhes.html">Detalhes</a>
+            </div>
+          </article>
+
+          <article class="match-card" data-tipo="passado">
+            <div class="match-head">
+              <span>Campeonato Brasileiro - 35a Rodada</span>
+              <span>25 Nov 2026</span>
+            </div>
+            <div class="match-teams">
+              <span>Internacional</span>
+              <span class="match-placar">1 x 1</span>
+              <span>Flamengo</span>
+            </div>
+            <div class="match-foot">
+              <span>Beira-Rio, Porto Alegre</span>
+              <a class="card-action" href="html/jogo-detalhes.html">Detalhes</a>
+            </div>
+          </article>
+
+          <article class="match-card" data-tipo="proximo">
+            <div class="match-head">
+              <span>Campeonato Brasileiro - 37a Rodada</span>
+              <span>06 Dez 2026</span>
+            </div>
+            <div class="match-teams">
+              <span>Flamengo</span>
+              <span class="match-placar">18:30</span>
+              <span>Fortaleza</span>
+            </div>
+            <div class="match-foot">
+              <span>Maracana, Rio de Janeiro</span>
+              <a class="card-action" href="html/jogo-detalhes.html">Detalhes</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Secao de Classificacao -->
+    <section id="classificacao" class="content-section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Campeonato</span>
+            <h2>Tabela de Classificacao</h2>
+          </div>
+          <span class="section-tag">Serie A</span>
+        </div>
+
+        <div class="table-wrap">
+          <table id="tabela-classificacao">
+            <thead>
+              <tr>
+                <th>Pos</th>
+                <th>Equipe</th>
+                <th>Pts</th>
+                <th>J</th>
+                <th>V</th>
+                <th>E</th>
+                <th>D</th>
+                <th>SG</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr class="destaque-flamengo">
+                <td>1º</td>
+                <td>Flamengo</td>
+                <td><strong>68</strong></td>
+                <td>36</td>
+                <td>20</td>
+                <td>8</td>
+                <td>8</td>
+                <td>26</td>
+              </tr>
+              <tr>
+                <td>2º</td>
+                <td>Palmeiras</td>
+                <td><strong>66</strong></td>
+                <td>36</td>
+                <td>19</td>
+                <td>9</td>
+                <td>8</td>
+                <td>22</td>
+              </tr>
+              <tr>
+                <td>3º</td>
+                <td>Botafogo</td>
+                <td><strong>64</strong></td>
+                <td>36</td>
+                <td>18</td>
+                <td>10</td>
+                <td>8</td>
+                <td>19</td>
+              </tr>
+              <tr>
+                <td>4º</td>
+                <td>Fortaleza</td>
+                <td><strong>61</strong></td>
+                <td>36</td>
+                <td>17</td>
+                <td>10</td>
+                <td>9</td>
+                <td>12</td>
+              </tr>
+              <tr>
+                <td>5º</td>
+                <td>Internacional</td>
+                <td><strong>59</strong></td>
+                <td>36</td>
+                <td>16</td>
+                <td>11</td>
+                <td>9</td>
+                <td>11</td>
+              </tr>
+              <tr>
+                <td>6º</td>
+                <td>Cruzeiro</td>
+                <td><strong>53</strong></td>
+                <td>36</td>
+                <td>15</td>
+                <td>8</td>
+                <td>13</td>
+                <td>4</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- Secao de Transmissoes -->
+    <section id="transmissoes" class="content-section section-dark">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-kicker">Onde Assistir</span>
+            <h2>Transmissoes</h2>
+          </div>
+          <span class="section-tag">Grade Oficial</span>
+        </div>
+
+        <div id="transmissoes-grid">
+          <article class="broadcast-card">
+            <span class="news-meta">06 Dez 2026 - 18:30 • Confirmado</span>
+            <h3>Flamengo x Fortaleza (37a Rodada)</h3>
+            <div class="channel-list">
+              <span class="channel-badge">Premiere</span>
+              <span class="channel-badge">TV Globo</span>
+            </div>
+          </article>
+
+          <article class="broadcast-card">
+            <span class="news-meta">06 Dez 2026 - 20:45 • Programado</span>
+            <h3>Pos-jogo, coletiva e analise tatica</h3>
+            <div class="channel-list">
+              <span class="channel-badge">FlaTV</span>
+              <span class="channel-badge">Canal Oficial</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Memorial &amp; Portal CRF</strong> — Clube de Regatas do Flamengo.
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
